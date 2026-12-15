@@ -970,7 +970,7 @@
       : `
         <div class="available-heading">Available cabins:</div>
         <ul class="cabin-list">
-          <li>No cabins currently available</li>
+          <li>limited availability</li>
         </ul>
       `;
 
@@ -990,7 +990,7 @@
   function renderWhatsAppButton(buttonText, date, guests, status, availableCabins = []) {
     const availableText = availableCabins.length
       ? availableCabins.join(", ")
-      : "No cabins currently available";
+      : "limited availability";
 
     const message = encodeURIComponent(
       `Hi, I checked availability on your website.\n\n` +
